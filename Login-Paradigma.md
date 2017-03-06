@@ -1,8 +1,4 @@
-Inhalt:
-
-1. Login Paradigma
-1. 1. Verbindung zwischen den Fragmenten
-2. Anmeldeverfahren 
+Inhalt
 
 **Login Paradigma**
 
