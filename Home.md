@@ -6,4 +6,4 @@ Die App ist in der Lage, alltägliche Tätigkeiten im Haushalt oder diversen and
 
 Über das Modul „**Ereignisverwaltung**“ können Familien ihre Aktivitäten und Geburtstage organisieren. Man wird nie wieder den Geburtstag der Großeltern vergessen. 
 
-Für die App spricht eine moderne Echtzeitdatenbank und die so schnelle Kommunikation unter den Familienangehörigen.  
+Für die App spricht eine moderne Echtzeitdatenbank und die so schnelle Kommunikation unter den Familienangehörigen. 
